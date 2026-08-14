@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+*.pem
+*.key
+.aws/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Data files - keep large/source datasets out of Git
+*.csv
+*.parquet
+*.json
+
+# Logs and temporary files
+*.log
+*.tmp

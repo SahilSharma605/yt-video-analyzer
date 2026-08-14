@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#444"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="280" fill="white"/>
+  <text x="550" y="35" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="bold">YouTube Video Analytics on AWS</text>
+
+  <g font-family="Arial, sans-serif" text-anchor="middle">
+    <rect x="30" y="95" width="145" height="80" rx="10" fill="#f4f4f4" stroke="#555"/>
+    <text x="102" y="125" font-size="17" font-weight="bold">Kaggle</text>
+    <text x="102" y="150" font-size="14">CSV + JSON</text>
+
+    <rect x="215" y="95" width="145" height="80" rx="10" fill="#f4f4f4" stroke="#555"/>
+    <text x="287" y="125" font-size="17" font-weight="bold">Amazon S3</text>
+    <text x="287" y="150" font-size="14">Raw Zone</text>
+
+    <rect x="400" y="75" width="150" height="120" rx="10" fill="#f4f4f4" stroke="#555"/>
+    <text x="475" y="110" font-size="17" font-weight="bold">Glue + Lambda</text>
+    <text x="475" y="137" font-size="14">Clean &amp; Transform</text>
+    <text x="475" y="162" font-size="14">CSV/JSON → Parquet</text>
+
+    <rect x="590" y="95" width="145" height="80" rx="10" fill="#f4f4f4" stroke="#555"/>
+    <text x="662" y="125" font-size="17" font-weight="bold">Amazon S3</text>
+    <text x="662" y="150" font-size="14">Analytics Zone</text>
+
+    <rect x="775" y="95" width="130" height="80" rx="10" fill="#f4f4f4" stroke="#555"/>
+    <text x="840" y="125" font-size="17" font-weight="bold">Athena</text>
+    <text x="840" y="150" font-size="14">SQL Analysis</text>
+
+    <rect x="945" y="95" width="125" height="80" rx="10" fill="#f4f4f4" stroke="#555"/>
+    <text x="1007" y="125" font-size="17" font-weight="bold">QuickSight</text>
+    <text x="1007" y="150" font-size="14">Dashboard</text>
+  </g>
+
+  <g stroke="#444" stroke-width="2" marker-end="url(#arrow)">
+    <line x1="175" y1="135" x2="208" y2="135"/>
+    <line x1="360" y1="135" x2="393" y2="135"/>
+    <line x1="550" y1="135" x2="583" y2="135"/>
+    <line x1="735" y1="135" x2="768" y2="135"/>
+    <line x1="905" y1="135" x2="938" y2="135"/>
+  </g>
+
+  <text x="550" y="235" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#555">Raw data is stored in S3, transformed to Parquet, queried with Athena, and optionally visualized in QuickSight.</text>
+</svg>
